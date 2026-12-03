@@ -396,3 +396,210 @@ footer p {
     font-size: 14px;
     font-weight: bold;
 }
+
+/* ============================= */
+/* HOME PAGE */
+/* Hero button */
+.hero-button {
+    position: absolute;
+    top: 75%;
+    left: 45%;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 12px 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Newsletter section */
+.connected-us {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    text-align: center;
+    padding: 30px;
+    margin: 20px;
+}
+
+.connected-us form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.connected-us .form-item {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.connected-us input {
+    padding: 10px;
+    border: 1px solid var(--text-color);
+}
+
+.connected-us button {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 10px 20px;
+    border: none;
+    margin-top: 20px;
+}
+
+/* Home features */
+.home-features {
+    text-align: center;
+    padding: 30px;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin: 20px;
+}
+
+.home-feature {
+    background-color: var(--secondary-color);
+    text-align: left;
+}
+
+.home-feature img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.feature-text {
+    padding: 15px;
+}
+
+.feature-text h3 {
+    color: var(--primary-color);
+}
+
+/* Trips button */
+.trips-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 12px 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    margin-top: auto;
+}
+
+/* TRIPS PAGE */
+
+/* Introduction */
+.trips-intro {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    text-align: center;
+    padding: 30px;
+    margin: 20px;
+}
+
+/* Trip cards */
+.trip-list {
+    text-align: center;
+    padding: 20px;
+}
+
+.trip-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 850px;
+    margin: 20px auto;
+}
+
+.trip-card {
+    background-color: var(--secondary-color);
+    text-align: left;
+    width: 100%;
+}
+
+.trip-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.trip-info {
+    padding: 10px;
+}
+
+.trip-info h3 {
+    color: var(--primary-color);
+    font-size: 18px;
+}
+
+.trip-info p {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+
+.trip-info h3 {
+    color: var(--primary-color);
+}
+
+/* Trips table */
+.trip-table-section {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.trip-table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    color: var(--text-color);
+}
+
+.trip-table th,
+.trip-table td {
+    border: 1px solid var(--primary-color);
+    padding: 12px;
+    text-align: left;
+}
+
+.trip-table th {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.trip-table tr:nth-child(even) {
+    background-color: var(--secondary-color);
+}
+
+/* Contact section */
+.trips-contact {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    text-align: center;
+    padding: 35px;
+    margin: 20px;
+}
+
+
+
